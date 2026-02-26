@@ -13,6 +13,9 @@ import HelloWorld from './components/HelloWorld.vue'
       <nav>
         <RouterLink to="/">Home</RouterLink>
         <RouterLink to="/about">About</RouterLink>
+        <p class="text-3xl text-red-700">
+          Tailwind
+        </p>
       </nav>
     </div>
   </header>
