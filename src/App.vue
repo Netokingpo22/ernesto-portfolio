@@ -4,7 +4,7 @@ import AppLayout from '@/layouts/AppLayout.vue'
 import { useTheme } from '@/composables/useTheme'
 import { onMounted } from 'vue'
 
-const { toggleTheme, initTheme } = useTheme()
+const { initTheme } = useTheme()
 
 onMounted(() => {
   initTheme()

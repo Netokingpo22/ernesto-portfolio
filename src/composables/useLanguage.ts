@@ -1,7 +1,7 @@
 import { ref } from 'vue'
 import { i18n } from '@/i18n'
 
-const language = ref<'es' | 'en'>((localStorage.getItem('lang') as 'es' | 'en') || 'es')
+const language = ref<'es' | 'en'>((localStorage.getItem('lang') as 'es' | 'en') || 'en')
 
 export function useLanguage() {
   const setLanguage = (value: 'es' | 'en') => {
